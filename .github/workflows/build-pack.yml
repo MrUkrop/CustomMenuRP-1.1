@@ -1,0 +1,42 @@
+name: Build Resource Pack
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate structure
+        run: |
+          test -f pack.mcmeta
+          test -f assets/minecraft/font/default.json
+          test -f assets/minecraft/textures/menu/gui_bg.png
+          test -f assets/minecraft/textures/menu/btn_auction.png
+          test -f assets/minecraft/textures/menu/btn_donate.png
+          test -f assets/minecraft/textures/menu/btn_warps.png
+          test -f assets/minecraft/textures/menu/ah/bg_ah.png
+          test -f assets/minecraft/textures/menu/ah/btn_refresh.png
+          test -f assets/minecraft/textures/menu/ah/btn_my_items.png
+          test -f assets/minecraft/textures/menu/ah/btn_prev.png
+          test -f assets/minecraft/textures/menu/ah/btn_next.png
+          test -f assets/minecraft/textures/menu/ah/btn_page.png
+
+      - name: Remove unnecessary files
+        run: |
+          rm -rf .github README.md .gitkeep
+          find . -name ".gitkeep" -delete
+
+      - name: Build ZIP
+        run: zip -r CustomMenuRP.zip pack.mcmeta assets
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CustomMenuRP
+          path: CustomMenuRP.zip
