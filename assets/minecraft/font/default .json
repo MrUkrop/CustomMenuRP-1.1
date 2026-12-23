@@ -9,66 +9,10 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:menu/btn_auction.png",
-      "ascent": -54,
-      "height": 72,
-      "chars": ["\uE001"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/btn_donate.png",
-      "ascent": -54,
-      "height": 72,
-      "chars": ["\uE002"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/btn_warps.png",
-      "ascent": -54,
-      "height": 72,
-      "chars": ["\uE003"]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:menu/ah/bg_ah.png",
       "ascent": 13,
       "height": 222,
       "chars": ["\uE100"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/ah/btn_refresh.png",
-      "ascent": -54,
-      "height": 18,
-      "chars": ["\uE101"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/ah/btn_my_items.png",
-      "ascent": -54,
-      "height": 18,
-      "chars": ["\uE102"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/ah/btn_prev.png",
-      "ascent": -54,
-      "height": 18,
-      "chars": ["\uE103"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/ah/btn_next.png",
-      "ascent": -54,
-      "height": 18,
-      "chars": ["\uE104"]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:menu/ah/btn_page.png",
-      "ascent": -54,
-      "height": 18,
-      "chars": ["\uE105"]
     },
     {
       "type": "space",
