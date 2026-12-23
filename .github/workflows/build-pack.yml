@@ -27,11 +27,6 @@ jobs:
           test -f assets/minecraft/textures/menu/ah/btn_next.png
           test -f assets/minecraft/textures/menu/ah/btn_page.png
 
-      - name: Remove unnecessary files
-        run: |
-          rm -rf .github README.md .gitkeep
-          find . -name ".gitkeep" -delete
-
       - name: Build ZIP
         run: zip -r CustomMenuRP.zip pack.mcmeta assets
 
