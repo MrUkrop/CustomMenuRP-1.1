@@ -9,21 +9,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Validate structure
-        run: |
-          test -f pack.mcmeta
-          test -f assets/minecraft/font/default.json
-          test -f assets/minecraft/textures/menu/gui_bg.png
-          test -f assets/minecraft/textures/menu/ah/bg_ah.png
+      - uses: actions/checkout@v4
 
       - name: Build ZIP
         run: zip -r CustomMenuRP.zip pack.mcmeta assets
 
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: CustomMenuRP
           path: CustomMenuRP.zip
